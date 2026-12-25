@@ -35,7 +35,7 @@ MAX_CORRELATION_GAP = 0.1
 
 
 def naive_stays(n: int, rng: np.random.Generator) -> Stays:
-    """Invent stays the quick way: each column on its own, every allowed value equally likely."""
+    """Invent stays the quick way: every allowed value equally likely, with only guests and price tied to the room."""
     room_type = rng.choice(ROOM_TYPES, size=n, p=ROOM_SHARES)
     guests = rng.integers(1, np.array([ROOM_CAPACITY[room] for room in room_type]) + 1)
     nights = rng.integers(1, MAX_NIGHTS + 1, size=n)
