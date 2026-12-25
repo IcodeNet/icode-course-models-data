@@ -1,0 +1,8 @@
+{
+  "schemaVersion": 1,
+  "title": "Invented tabular data",
+  "description": "Invent a table of hotel guests and stays with Faker and your own generators, from a fixed seed, with contact details that can never belong to a real person, and check every row against the hotel's rules.",
+  "runtime": "python",
+  "entry": "main.py",
+  "task": "Implement email_for, drama_phone, invent_guest and problems in main.py, then run the tests."
+}
