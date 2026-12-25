@@ -20,7 +20,7 @@ So the team compares the invented table with the **reference**: the real table, 
 
 **Two generators.** `main.py` holds both, ready-made:
 
-- `naive_stays` is lesson 1's quick way: each column on its own, every allowed value equally likely.
+- `naive_stays` is lesson 1's quick way: the room is drawn at the reference's shares, every other allowed value is equally likely, and only guests and price are tied to the room.
 - `shaped_stays` learns the shape from **summaries** of the reference, never its rows: the share of each room and of each number of guests, the average lead time for each number of guests, and straight-line fits for nights and price. Learning from summaries, not copying rows, is also what keeps real people out of invented data; lesson 4 tests that.
 
 ## Check questions
