@@ -1,0 +1,8 @@
+{
+  "schemaVersion": 1,
+  "title": "Is it realistic? Compare to the shape of real data",
+  "description": "Compare an invented table with a reference column by column, with the Kolmogorov-Smirnov distance and its p-value, and pair by pair, with correlations, and see why a generator that keeps every rule can still fail.",
+  "runtime": "python",
+  "entry": "main.py",
+  "task": "Implement ks_distance, compare_column, correlation_gaps and realism_report in main.py, then run the tests."
+}

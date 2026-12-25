@@ -1,0 +1,8 @@
+{
+  "schemaVersion": 1,
+  "title": "Invented text with a local model",
+  "description": "Write a prompt for each invented stay, ask a small local model for a guest review, check every reply for contact details, chatbot talk, length and topic, retry the ones that fail, and measure how many reviews repeat.",
+  "runtime": "python",
+  "entry": "main.py",
+  "task": "Implement build_prompt, check_review, invent_reviews and distinct_share in main.py, then run the tests."
+}
