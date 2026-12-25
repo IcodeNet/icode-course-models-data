@@ -8,7 +8,7 @@ This course teaches the other way on both counts. You **invent** the data, so th
 
 **The goal.** By the end of this course, you can invent tables and text that describe nobody real; check that they have the shape of the real thing and that no real person has leaked in; run a model on your own computer; make it small enough for a small device; serve it to many users at once; and write a costed plan for running it in the cloud.
 
-**How it runs.** The examples follow an invented hotel, called Harbour View Hotel, its guests, their stays and their reviews. Every row is made up by a program with a fixed seed, and no row describes a real hotel or person. The written lessons run on your own computer, offline and at no cost, with [numpy](https://numpy.org/doc/stable/), a free Python library for arrays of numbers, and [Faker](https://faker.readthedocs.io/en/stable/), a free Python library that makes up names, addresses and other details.
+**How it runs.** The examples follow an invented hotel, called Harbour View Hotel, its guests, their stays and their reviews. Every row is made up by a program with a fixed seed, and no row describes a real hotel or person. The written lessons run on your own computer, offline and at no cost, with [numpy](https://numpy.org/doc/stable/), a free Python library for arrays of numbers, and [Faker](https://faker.readthedocs.io/en/stable/), a free Python library that makes up names, addresses and other details. Lesson 2 can also use a small free model on your own computer; its tests pass without one.
 
 ```text
 Start here    needs, and the half of the course that answers each one
@@ -18,7 +18,7 @@ Lessons 5-6   a model on your own computer, and a smaller one for a small device
 Lessons 7-8   serving many users, and a costed plan for the cloud
 ```
 
-Lesson 1 is written. Lessons 2 to 8 are planned.
+Lessons 1 to 3 are written. Lessons 4 to 8 are planned.
 
 **What you need to know first:** simple Python (functions, lists, dictionaries and loops). You need no statistics beyond an average: each lesson explains the ideas it uses.
 

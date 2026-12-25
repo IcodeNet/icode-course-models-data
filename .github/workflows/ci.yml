@@ -1,6 +1,7 @@
 name: CI
-# Small on purpose: every pull request runs it. Every lesson uses invented data and numpy on the CPU, so the job
-# needs no API key, no model download and no network after setup. A run takes a few minutes; a newer push to the same
+# Small on purpose: every pull request runs it. Every lesson uses invented data on the CPU, and lesson 2's tests use
+# the stand-in model's hand-written replies, so the job needs no API key, no Ollama, no model download and no network
+# after setup. A run takes a few minutes; a newer push to the same
 # branch cancels the run in progress.
 on:
   pull_request:

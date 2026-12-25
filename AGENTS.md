@@ -47,7 +47,7 @@ Every hands-on step is written in this order:
 6. **Recap:** the module's recap step (`"isRecap": true`): what each step solved, what changes in production, check questions and Further reading.
 
 ## Data, cost and secrets
-- Lessons use numpy and Faker on the CPU, with small invented datasets (a few thousand rows at most) so that a test runs in seconds on a laptop.
+- Lessons use numpy, Faker and scipy on the CPU, with small invented datasets (a few thousand rows at most) so that a test runs in seconds on a laptop.
 - No lesson's tests use a paid provider, a cloud account, the network or a model download. A local model is optional for the learner and never needed by CI.
 - Never commit credentials, API keys, tokens, connection strings or private data. Commit `.env.example` placeholders only.
 - Use synthetic data only in examples, fixtures and tests. No real hotels, people, customers, employers, email addresses or phone numbers.
