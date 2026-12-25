@@ -1,6 +1,6 @@
 {
   "hosts": ["ofcom.org.uk"],
   "why": {
-    "ofcom.org.uk": "Ofcom's site answers automated checks with HTTP 403 and serves the page to people. Lesson 1 links its page on telephone numbers for drama; check it by hand when the lesson changes."
+    "ofcom.org.uk": "Ofcom, the UK's communications regulator, refuses automated requests with HTTP 403, so the checker cannot read its site. It is the official source for the telephone numbers kept for drama, which lesson 1 uses. The lesson's ofcom.org.uk link was confirmed in a web search on 25 Dec 2026. Review by 25 Jun 2027: open every ofcom.org.uk link by hand, and remove this entry if the site answers the checker again."
   }
 }
