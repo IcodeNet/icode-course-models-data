@@ -34,7 +34,7 @@
       ]
     },
     {
-      "description": "The Python packages (numpy, Faker, pytest, ruff) are pinned exactly in pyproject.toml and requirements.lock: its updates arrive as one PR a week, and a person regenerates the lock and reads the release notes",
+      "description": "The Python packages (numpy, Faker, scipy, pytest, ruff) are pinned exactly in pyproject.toml and requirements.lock: its updates arrive as one PR a week, and a person regenerates the lock and reads the release notes",
       "matchManagers": [
         "pep621"
       ],

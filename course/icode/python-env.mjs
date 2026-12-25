@@ -3,13 +3,17 @@
 // Windows) goes first on PATH for every course command (run.mjs, acceptance.mjs).
 //
 //   node icode/python-env.mjs setup    create .venv and install the pinned packages (the track's `setup` script)
-//   node icode/python-env.mjs doctor   check Python and the packages (the track's `doctor` script)
+//   node icode/python-env.mjs doctor   check Python, the packages and Ollama (the track's `doctor` script)
 import { spawnSync } from "node:child_process";
 import { existsSync, readFileSync } from "node:fs";
 import { delimiter, dirname, join, resolve } from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
 
 export const MIN_PYTHON = [3, 12];
+export const OLLAMA_URL = "http://127.0.0.1:11434";
+// The course's free local model, pinned by its Ollama tag: a model of about 0.5 billion parameters (398 MB to download).
+// package.json names it too (`config.localModel`), for `npm run help`; a test checks that the two agree.
+export const DEFAULT_MODEL = "qwen2.5:0.5b";
 const PYTHON_DOWNLOAD = "https://www.python.org/downloads/";
 
 const here = dirname(fileURLToPath(import.meta.url));
@@ -82,13 +86,13 @@ function setup() {
       return 1;
     }
   }
-  console.log("Python environment ready. The course needs no model download and no network from here on.");
+  console.log("Python environment ready. The tests need no model. To try a real model, run `npm run local-model`: it checks Ollama (free) and downloads " + DEFAULT_MODEL + ".");
   return 0;
 }
 
 const IMPORT_CHECK = [
-  "import importlib.metadata as m, course_support, numpy, faker, pytest",
-  "print(' '.join(f'{n}={m.version(n)}' for n in ('numpy', 'faker', 'pytest', 'ruff')))",
+  "import importlib.metadata as m, course_support, numpy, faker, scipy, pytest",
+  "print(' '.join(f'{n}={m.version(n)}' for n in ('numpy', 'faker', 'scipy', 'pytest', 'ruff')))",
 ].join("; ");
 
 async function doctor() {
@@ -109,6 +113,15 @@ async function doctor() {
   else {
     console.error("FAIL  The course packages are not installed. Run `npm run setup`.");
     failed = true;
+  }
+  // Ollama is optional for the tests and needed to try a real model, so its absence is a warning.
+  try {
+    const response = await fetch(`${OLLAMA_URL}/api/tags`, { signal: AbortSignal.timeout(2000) });
+    const models = ((await response.json()).models ?? []).map((model) => model.name);
+    if (models.includes(DEFAULT_MODEL)) console.log(`ok    Ollama is running and has ${DEFAULT_MODEL}`);
+    else console.log(`warn  Ollama is running but ${DEFAULT_MODEL} is not downloaded. Run \`npm run local-model\`.`);
+  } catch {
+    console.log("warn  Ollama does not answer on 127.0.0.1:11434. The tests do not need it. To try a real model, run `npm run local-model`: it starts Ollama, or shows how to install it.");
   }
   return failed ? 1 : 0;
 }

@@ -12,7 +12,7 @@ The story behind the numbers, which lesson 3 checks an invented copy against:
   small discount for booking early.
 
 So the columns are not independent: ``guests`` moves with ``lead_time_days``, ``lead_time_days`` with ``nights``, and
-``guests`` with ``price_per_night``. A generator that invents each column on its own misses that.
+``guests`` with ``price_per_night``. A generator that invents columns without linking them misses that.
 """
 
 from dataclasses import dataclass

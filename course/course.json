@@ -9,7 +9,7 @@
       "title": "Python",
       "language": "Python",
       "runtime": "python",
-      "description": "Python 3.12 or later with pytest. Lessons use numpy and Faker on invented data, offline, at no cost.",
+      "description": "Python 3.12 or later with pytest. Lessons use numpy, Faker and scipy on invented data, and an optional free local model, offline, at no cost.",
       "setup": "setup:python",
       "doctor": "doctor:python",
       "requires": {
@@ -42,6 +42,27 @@
           "title": "Invented tabular data",
           "steps": [
             "01"
+          ]
+        },
+        {
+          "id": "invented-text",
+          "title": "Invented text with a local model",
+          "steps": [
+            "02"
+          ]
+        },
+        {
+          "id": "is-it-realistic",
+          "title": "Is it realistic? Compare to the shape of real data",
+          "steps": [
+            "03"
+          ]
+        },
+        {
+          "id": "module-recap",
+          "title": "Recap: what we learned",
+          "steps": [
+            "09"
           ]
         }
       ]
