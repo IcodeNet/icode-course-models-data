@@ -35,7 +35,7 @@ It sits on the path to becoming an AI engineer, beside the courses on language m
 1. [Prompt engineering with local models](https://github.com/IcodeNet/icode-course-prompt-engineering): ask a model well, and measure the answers.
 2. [LangChain and LangGraph](https://github.com/IcodeNet/langchain-langgraph-course): build agents that use tools.
 3. [AI Agents and Evals](https://github.com/IcodeNet/icode-course-agents-evals): test an agent with golden sets (cases with trusted answers), judges and traces.
-4. [Classic ML and text analysis](https://github.com/IcodeNet/icode-course-models-data): small models for numbers, labels, groups and text.
+4. [Classic ML and text analysis](https://github.com/IcodeNet/icode-course-ml-text): small models for numbers, labels, groups and text.
 5. **This course:** invented data that is safe to share, and models that you host yourself.
 6. [AI governance: fairness, explainability and compliance](https://github.com/IcodeNet/icode-course-ai-governance): test models for unfair results, and keep the records that the rules ask for.
 
