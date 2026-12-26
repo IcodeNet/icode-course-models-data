@@ -1,4 +1,4 @@
-"""Tests for the stand-in model that lets lesson 2 run, and be tested, with no real model."""
+"""Tests for the stand-in model that lets step 1.2 run, and be tested, with no real model."""
 
 import re
 

@@ -8,7 +8,7 @@ reply every time, with no network. `StandInModel(replies)` is a function that ta
 are not a recording of any model: they are written to include the faults that a small model's replies really have
 (contact details, a chatty opening, a reply that is too short or too long, a repeat), so that a lesson's checks have
 something to catch. Every name, hotel and detail in them is invented, and the contact details are the reserved,
-never-real kind from lesson 1 (example.com, and Ofcom's drama range).
+never-real kind from step 1.1 (example.com, and Ofcom's drama range).
 """
 
 from dataclasses import dataclass, field

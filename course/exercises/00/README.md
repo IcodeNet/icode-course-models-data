@@ -8,17 +8,17 @@ This course teaches the other way on both counts. You **invent** the data, so th
 
 **The goal.** By the end of this course, you can invent tables and text that describe nobody real; check that they have the shape of the real thing and that no real person has leaked in; run a model on your own computer; make it small enough for a small device; serve it to many users at once; and write a costed plan for running it in the cloud.
 
-**How it runs.** The examples follow an invented hotel, called Harbour View Hotel, its guests, their stays and their reviews. Every row is made up by a program with a fixed seed, and no row describes a real hotel or person. The written lessons run on your own computer, offline and at no cost, with [numpy](https://numpy.org/doc/stable/), a free Python library for arrays of numbers, [Faker](https://faker.readthedocs.io/en/stable/), a free Python library that makes up names, addresses and other details, and [SciPy](https://docs.scipy.org/doc/scipy/), a free Python library for statistics. Lesson 2 can also use a small free model on your own computer; its tests pass without one.
+**How it runs.** The examples follow an invented hotel, called Harbour View Hotel, its guests, their stays and their reviews. Every row is made up by a program with a fixed seed, and no row describes a real hotel or person. The written lessons run on your own computer, offline and at no cost, with [numpy](https://numpy.org/doc/stable/), a free Python library for arrays of numbers, [Faker](https://faker.readthedocs.io/en/stable/), a free Python library that makes up names, addresses and other details, and [SciPy](https://docs.scipy.org/doc/scipy/), a free Python library for statistics. Step 1.2 can also use a small free model on your own computer; its tests pass without one.
 
 ```text
-Start here    needs, and the half of the course that answers each one
-Lessons 1-3   inventing data: tables, text, and a check that it looks real
-Lesson 4      proving that no real person leaks in
-Lessons 5-6   a model on your own computer, and a smaller one for a small device
-Lessons 7-8   serving many users, and a costed plan for the cloud
+Module 0      start here: needs, and the half of the course that answers each one
+Module 1      inventing data: tables, text, and a check that it looks real
+Planned       proving that no real person leaks in
+Planned       a model on your own computer, and a smaller one for a small device
+Planned       serving many users, and a costed plan for the cloud
 ```
 
-Lessons 1 to 3 are written. Lessons 4 to 8 are planned.
+Modules 0 and 1 are written. The later lessons are planned, and their modules are numbered when they are written.
 
 **What you need to know first:** simple Python (functions, lists, dictionaries and loops). You need no statistics beyond an average: each lesson explains the ideas it uses.
 
@@ -32,7 +32,7 @@ Lessons 1 to 3 are written. Lessons 4 to 8 are planned.
 
 | Term | What it means | For Harbour View Hotel |
 |---|---|---|
-| Seed | The starting number of a random-number generator: the same seed gives the same "random" rows every time | Everyone who runs lesson 1 gets the same 1,000 guests |
+| Seed | The starting number of a random-number generator: the same seed gives the same "random" rows every time | Everyone who runs step 1.1 gets the same 1,000 guests |
 | Reference data | The data that the invented data must resemble: in a real project, the real table that you may study and may not copy | The hotel's table of past stays |
 | Distribution | How the values of one column are spread: which are common, which are rare | Most stays are short, a few are long |
 | Correlation | How two columns move together: when one is high, is the other high too? | Bigger groups book further ahead |
@@ -68,7 +68,7 @@ options:
 answer: Synthetic data, because the need is for rows that describe nobody real
 explanation: >-
   The need is for data to test with, and real guests' data may not be copied into a test system. Invented rows
-  answer it. Lesson 1 builds exactly this table.
+  answer it. Step 1.1 builds exactly this table.
 ```
 
 ```question
@@ -81,8 +81,8 @@ options:
 answer: Quantisation
 explanation: >-
   Quantisation stores a model's numbers with fewer digits, so that it needs less memory and runs faster, at some
-  cost in quality. With no network, the model has to run on the tablet itself, which is self-hosting. Lesson 6
-  measures what quantisation saves and what it costs.
+  cost in quality. With no network, the model has to run on the tablet itself, which is self-hosting. The planned lesson on
+  shrinking a model measures what quantisation saves and what it costs.
 ```
 
 ```question
@@ -104,7 +104,7 @@ prompt: In your own words, why must invented data be both safe and realistic?
 answer: Safe, so that no row describes or points to a real person, which is the reason for inventing it. Realistic, so that a test on it tells you how the product behaves on real data; data that is safe and unrealistic passes tests that real data would fail.
 explanation: >-
   Each one alone is easy: random noise is safe and useless, and a copy of the real table is realistic and unsafe.
-  Lessons 1 to 3 build realism and check it with numbers; lesson 4 checks safety.
+  Steps 1.1 to 1.3 build realism and check it with numbers; the planned leak check checks safety.
 ```
 
 ## Hands-on
@@ -124,8 +124,8 @@ cd .workshop/tracks/python/playgrounds/00
 python main.py
 ```
 
-On Windows, activate with `.venv\Scripts\activate`. Two needs are synthetic data, two are self-hosting and one is serving. **Experiment:** add the need `"Sample guest emails to test the inbox filter"` to `NEEDS`, asking for `"data that describes nobody real"`, and run it again. It is synthetic data, as text this time, and lesson 2 builds it.
+On Windows, activate with `.venv\Scripts\activate`. Two needs are synthetic data, two are self-hosting and one is serving. **Experiment:** add the need `"Sample guest emails to test the inbox filter"` to `NEEDS`, asking for `"data that describes nobody real"`, and run it again. It is synthetic data, as text this time, and step 1.2 builds it.
 
 ## Recap and next
 
-You know the goal of the course, the main terms and where it sits on the path, and you can tell which half of the course answers a need. **Next:** lesson 1 invents a table of 1,000 guests that keeps the hotel's rules and is safe to share.
+You know the goal of the course, the main terms and where it sits on the path, and you can tell which half of the course answers a need. **Next:** the Module 0 recap, then step 1.1, which invents a table of 1,000 guests that keeps the hotel's rules and is safe to share.

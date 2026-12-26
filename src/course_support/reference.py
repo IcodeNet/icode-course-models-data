@@ -4,7 +4,7 @@ In a real project the reference is the real table, such as last year's bookings,
 or share because it describes real people. This course has no real data, so this module invents the reference too,
 with a fixed seed, and plays that role. No row describes a real hotel, guest or stay; Harbour View Hotel is invented.
 
-The story behind the numbers, which lesson 3 checks an invented copy against:
+The story behind the numbers, which step 1.3 checks an invented copy against:
 
 - most rooms are standard, fewer are deluxe and a few are suites, and a bigger room holds more guests;
 - groups of more guests book further ahead, and stays booked further ahead last longer;
@@ -55,7 +55,7 @@ LEAD_TIME_PER_GUEST = 25.0
 NIGHTS_BASE = 1.0
 NIGHTS_LEAD_DAYS = 40.0
 
-# The numeric columns that lesson 3 compares, in order.
+# The numeric columns that step 1.3 compares, in order.
 COLUMNS = ("guests", "nights", "lead_time_days", "price_per_night")
 
 
