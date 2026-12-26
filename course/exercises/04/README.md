@@ -1,6 +1,6 @@
 # Recap: what we learned
 
-Module 0 started from what Harbour View Hotel needs and sorted each need by the half of the course that answers it: invented data that describes nobody real, or a model that the hotel runs and serves itself. Writing down which kind of answer a need has comes before choosing any tool.
+Module 0 starts from what Harbour View Hotel needs and sorts each need by the half of the course that answers it: invented data that describes nobody real, or a model that the hotel runs and serves itself. Writing down which kind of answer a need has comes before choosing any tool.
 
 There is no hands-on in this step. `notes.md` is yours to fill in.
 
