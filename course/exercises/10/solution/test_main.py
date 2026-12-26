@@ -1,4 +1,4 @@
-"""Tests for lesson 1. They use invented guests only: Faker's names, and this lesson's own safe contact details."""
+"""Tests for step 1.1. They use invented guests only: Faker's names, and this lesson's own safe contact details."""
 
 import numpy as np
 from faker import Faker

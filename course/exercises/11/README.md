@@ -12,7 +12,7 @@ A model's text needs more checking than Faker's names, not less. A model can sli
 
 **A local model, through Ollama.** [Ollama](https://ollama.com/) is a free program that downloads models and runs them on your own computer. It answers on the address `http://127.0.0.1:11434`, which only your own computer can reach. The course's model is `qwen2.5:0.5b` ([its page](https://ollama.com/library/qwen2.5)): Qwen 2.5 with about 0.5 billion **parameters**, the numbers that a model learns in training. It is small for a language model, 398 MB to download, and runs on an ordinary laptop with no graphics card. Its licence, Apache 2.0, allows this use. `ask_ollama` in `main.py` sends the prompt to Ollama's [generate API](https://github.com/ollama/ollama/blob/main/docs/api.md) with three settings:
 
-- `seed`: as in lesson 1, the starting number of the model's random choices, so that the same prompt gives the same reply on the same computer;
+- `seed`: as in step 1.1, the starting number of the model's random choices, so that the same prompt gives the same reply on the same computer;
 - `temperature`: how freely the model picks its words. At 0 it always takes the likeliest next word; this lesson uses 0.8 so that reviews differ;
 - `num_predict`: the most **tokens**, pieces of words, that one reply may have; 120 is enough for a few sentences.
 
@@ -80,7 +80,7 @@ prompt: In your own words, why measure the share of reviews that are different f
 answer: Because a model asked similar questions writes similar text, and repeated reviews add nothing to a test. The share shows whether the invented text has the variety of real reviews, and when to raise the temperature or vary the prompts.
 explanation: >-
   Each review can pass every check while the set as a whole is poor. That is the same lesson as the average stay in
-  lesson 1: rows can each be fine while the table is not. Lesson 3 measures the table as a whole.
+  step 1.1: rows can each be fine while the table is not. Step 1.3 measures the table as a whole.
 ```
 
 ## Hands-on
@@ -98,7 +98,7 @@ Press **Run tests**, and use **Compare** when you are stuck.
 
 ```sh
 source .venv/bin/activate
-cd .workshop/tracks/python/playgrounds/02
+cd .workshop/tracks/python/playgrounds/11
 python main.py
 ```
 
@@ -108,4 +108,4 @@ The first line says the replies come from the stand-in model. The deluxe stay's 
 
 ## Recap and next
 
-You invented text from table rows with a local model, checked every reply before keeping it, retried the failures within a limit, and measured how many reviews repeat. The stand-in model made it repeatable and testable with no model at all. **Next:** lesson 3 asks whether an invented table as a whole looks like the real one, and measures it.
+You invented text from table rows with a local model, checked every reply before keeping it, retried the failures within a limit, and measured how many reviews repeat. The stand-in model made it repeatable and testable with no model at all. **Next:** step 1.3 asks whether an invented table as a whole looks like the real one, and measures it.

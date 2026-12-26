@@ -2,7 +2,7 @@
 
 ## Concept
 
-Lesson 1's guests kept every rule, row by row, and still gave an average stay of 7.6 nights, where most real stays are short. That is the trap of invented data: every row can be valid while the table as a whole looks nothing like the real one. A booking screen tested on it meets long stays far too often, and a report tested on it shows totals that no real month would.
+Step 1.1's guests kept every rule, row by row, and still gave an average stay of 7.6 nights, where most real stays are short. That is the trap of invented data: every row can be valid while the table as a whole looks nothing like the real one. A booking screen tested on it meets long stays far too often, and a report tested on it shows totals that no real month would.
 
 So the team compares the invented table with the **reference**: the real table, which they may study and may not copy. Here the reference is Harbour View Hotel's table of 2,000 past stays, in `course_support/reference.py`. It is invented too, because this course has no real data, and it plays the part of the real table. The comparison asks two questions, each with a number: is every column **spread** the same way as in the reference, and do the columns **move together** as they do in the reference?
 
@@ -20,8 +20,8 @@ So the team compares the invented table with the **reference**: the real table, 
 
 **Two generators.** `main.py` holds both, ready-made:
 
-- `naive_stays` is lesson 1's quick way: the room is drawn at the reference's shares, every other allowed value is equally likely, and only guests and price are tied to the room.
-- `shaped_stays` learns the shape from **summaries** of the reference, never its rows: the share of each room and of each number of guests, the average lead time for each number of guests, and straight-line fits for nights and price. Learning from summaries, not copying rows, is also what keeps real people out of invented data; lesson 4 tests that.
+- `naive_stays` is step 1.1's quick way: the room is drawn at the reference's shares, every other allowed value is equally likely, and only guests and price are tied to the room.
+- `shaped_stays` learns the shape from **summaries** of the reference, never its rows: the share of each room and of each number of guests, the average lead time for each number of guests, and straight-line fits for nights and price. Learning from summaries, not copying rows, is also what keeps real people out of invented data; the planned leak check tests that.
 
 ## Check questions
 
@@ -88,7 +88,7 @@ Press **Run tests**, and use **Compare** when you are stuck.
 
 ```sh
 source .venv/bin/activate
-cd .workshop/tracks/python/playgrounds/03
+cd .workshop/tracks/python/playgrounds/12
 python main.py
 ```
 
@@ -96,4 +96,4 @@ The first line gives the reference's correlations: guests and lead time 0.44, ni
 
 ## Recap and next
 
-You compared an invented table with a reference by its distributions, with the Kolmogorov-Smirnov distance and p-value, and by its correlations, and saw a generator that keeps every rule fail both. **Next:** the Module 1 recap goes over what each lesson solved; lesson 4 then checks the other half of the promise, that no real person has leaked into the invented data.
+You compared an invented table with a reference by its distributions, with the Kolmogorov-Smirnov distance and p-value, and by its correlations, and saw a generator that keeps every rule fail both. **Next:** the Module 1 recap goes over what each step solved; the planned leak check then checks the other half of the promise, that no real person has leaked into the invented data.

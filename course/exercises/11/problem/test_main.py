@@ -1,4 +1,4 @@
-"""Tests for lesson 2. They use the stand-in model's hand-written replies only: no Ollama, no network."""
+"""Tests for step 1.2. They use the stand-in model's hand-written replies only: no Ollama, no network."""
 
 from course_support.stand_in import SAMPLE_REVIEWS, StandInModel
 from main import MAX_ATTEMPTS, STAYS, build_prompt, check_review, distinct_share, invent_reviews

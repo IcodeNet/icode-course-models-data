@@ -88,14 +88,14 @@ Press **Run tests**, and use **Compare** when you are stuck.
 
 ```sh
 source .venv/bin/activate
-cd .workshop/tracks/python/playgrounds/01
+cd .workshop/tracks/python/playgrounds/10
 python main.py
 ```
 
 It prints three invented guests, such as `Brandon Wells` at `brandon.wells.0001@example.com` and `07700 900684`. Of the 1,000 guests, 0 break a rule and all 1,000 email addresses are different. The rooms come out as 597 standard, 304 deluxe and 99 suites, close to the shares of 60%, 30% and 10%. The same seed gives the same table: True. **Experiment:** change `GUEST_SEED` to 8 and run it again. The guests change, the counts of each room change a little, and still 0 rows break a rule.
 
-One number in the output is a warning: the average stay is 7.6 nights. Every stay from 1 to 14 nights is equally likely in this generator, and at a real hotel most stays are short. Each row keeps the rules, and the table as a whole does not look like the real thing. Lesson 3 measures exactly that.
+One number in the output is a warning: the average stay is 7.6 nights. Every stay from 1 to 14 nights is equally likely in this generator, and at a real hotel most stays are short. Each row keeps the rules, and the table as a whole does not look like the real thing. Step 1.3 measures exactly that.
 
 ## Recap and next
 
-You invented a repeatable table from a seed, used Faker for names and your own generators for contact details that can never reach a real person, and checked every row against the hotel's rules. **Next:** lesson 2 invents text, guest reviews, with a small model on your own computer, and checks every reply before it is kept.
+You invented a repeatable table from a seed, used Faker for names and your own generators for contact details that can never reach a real person, and checked every row against the hotel's rules. **Next:** step 1.2 invents text, guest reviews, with a small model on your own computer, and checks every reply before it is kept.

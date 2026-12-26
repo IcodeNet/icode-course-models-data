@@ -6,7 +6,7 @@ AI products need two things that are easy to get wrong. They need data to build 
 
 **Who it is for:** developers who can read simple Python and want to build and test AI products without real customer data or a paid model. You need no statistics beyond an average.
 
-**Free and offline.** There is no account, no API key and no charge. The written lessons use [numpy](https://numpy.org/doc/stable/), [Faker](https://faker.readthedocs.io/en/stable/) and [scipy](https://docs.scipy.org/doc/scipy/), free Python libraries, on data that the course generates in code. Every guest, stay and review is invented, so no row describes a real hotel or person. Lesson 2 can use a small free model, `qwen2.5:0.5b` (398 MB), on your own computer through [Ollama](https://ollama.com/). It is optional: the lesson's tests use hand-written stand-in replies and need no model.
+**Free and offline.** There is no account, no API key and no charge. The written lessons use [numpy](https://numpy.org/doc/stable/), [Faker](https://faker.readthedocs.io/en/stable/) and [scipy](https://docs.scipy.org/doc/scipy/), free Python libraries, on data that the course generates in code. Every guest, stay and review is invented, so no row describes a real hotel or person. Step 1.2 can use a small free model, `qwen2.5:0.5b` (398 MB), on your own computer through [Ollama](https://ollama.com/). It is optional: the lesson's tests use hand-written stand-in replies and need no model.
 
 Every lesson connects a concept, the theory with links to official sources, check questions with explained answers, and a coding task with tests, in [Icode Workshop](https://github.com/IcodeNet/Icode-workshop), the course engine.
 
@@ -16,17 +16,17 @@ The examples follow an invented hotel, called Harbour View Hotel, its guests, th
 
 | # | Lesson | The idea | You build | Status |
 |---|---|---|---|---|
-| – | Start here | The goal, the main terms and the path | A check of which half of the course answers each need | Written |
-| 1 | Invented tabular data | Seeds, Faker, and your own generators for what must never be real | A table of 1,000 invented guests that keeps the hotel's rules | Written |
-| 2 | Invented text with a local model | A prompt per row, checks on every reply, and retries | Invented reviews, each checked before it is kept | Written |
-| 3 | Is it realistic? | Distributions, correlations and a simple statistical test | A report that compares invented data with a reference | Written |
-| 4 | Proving no real person leaks in | Copies, near copies and rare combinations | A leak check that an invented table must pass | Coming next |
-| 5 | Serve a model locally | Ollama and llama.cpp, and what a model server does | A model answering on your own computer, measured | Coming next |
-| 6 | Shrink it for a small device | Quantisation and ONNX Runtime | A smaller model, with its speed and quality measured | Coming next |
-| 7 | Serving many users | Batching, limits and a load test | A load test that finds where the server slows down | Coming next |
-| 8 | A costed cloud plan | What hosting a model costs, and a live step that is optional | A plan with its costs worked out | Coming next |
+| 0.1 | Start here | The goal, the main terms and the path | A check of which half of the course answers each need | Written |
+| 1.1 | Invented tabular data | Seeds, Faker, and your own generators for what must never be real | A table of 1,000 invented guests that keeps the hotel's rules | Written |
+| 1.2 | Invented text with a local model | A prompt per row, checks on every reply, and retries | Invented reviews, each checked before it is kept | Written |
+| 1.3 | Is it realistic? | Distributions, correlations and a simple statistical test | A report that compares invented data with a reference | Written |
+| – | Proving no real person leaks in | Copies, near copies and rare combinations | A leak check that an invented table must pass | Coming next |
+| – | Serve a model locally | Ollama and llama.cpp, and what a model server does | A model answering on your own computer, measured | Coming next |
+| – | Shrink it for a small device | Quantisation and ONNX Runtime | A smaller model, with its speed and quality measured | Coming next |
+| – | Serving many users | Batching, limits and a load test | A load test that finds where the server slows down | Coming next |
+| – | A costed cloud plan | What hosting a model costs, and a live step that is optional | A plan with its costs worked out | Coming next |
 
-Module 1 (lessons 1 to 3) ends with a recap step, [Recap: what we learned](course/exercises/09/README.md), which goes back over what each lesson solved and what changes in production. It has no hands-on.
+The # column is the step number that the workshop shows: the module, a dot, and the step's place in the module. Planned lessons get theirs when they are written. Each module ends with a recap step: [Module 0's](course/exercises/04/README.md) is step 0.2 and [Module 1's](course/exercises/13/README.md) is step 1.4. Each goes back over what each step solved and what changes in production, and has no hands-on.
 
 ## Where this course fits
 
@@ -46,7 +46,7 @@ None of them is required first. Invented data is what the evals course's golden 
 - **Python 3.12 or later**, from [python.org](https://www.python.org/downloads/).
 - **Node.js 22.13 or later**, with npm. You write Python; Node.js runs Icode Workshop.
 - **Git.**
-- **Optional: [Ollama](https://ollama.com/download)**, to try lesson 2 with a real model. `npm run local-model` checks it, starts it and downloads the course's model; it shows how to install Ollama if it is missing, and installs nothing itself. The tests never need it.
+- **Optional: [Ollama](https://ollama.com/download)**, to try step 1.2 with a real model. `npm run local-model` checks it, starts it and downloads the course's model; it shows how to install Ollama if it is missing, and installs nothing itself. The tests never need it.
 
 ## Start
 
@@ -68,7 +68,7 @@ Each lesson ends with a program to run yourself:
 ```sh
 cd course
 source .venv/bin/activate                          # Windows: .venv\Scripts\activate
-cd .workshop/tracks/python/playgrounds/01          # the number of the lesson
+cd .workshop/tracks/python/playgrounds/10          # the step's folder: 10 for step 1.1
 python main.py
 ```
 
@@ -87,7 +87,7 @@ From `course/`:
 | `npm run help` | A set-up tutorial in the terminal: shows what is done, explains each step and gives the next command. It changes nothing |
 | `npm run setup` | Installs the engine and the Python environment |
 | `npm run doctor` | Checks the engine, Node.js, Python and the packages, and whether Ollama has the course's model (a warning only) |
-| `npm run local-model` | Optional: gets Ollama and the course's model, `qwen2.5:0.5b`, ready for lesson 2's `--live` run |
+| `npm run local-model` | Optional: gets Ollama and the course's model, `qwen2.5:0.5b`, ready for step 1.2's `--live` run |
 | `npm start` | Starts the workshop |
 | `npm run validate` | Checks the course structure and the check questions |
 | `npm test` | Checks that every starter fails and every solution passes |

@@ -1,4 +1,4 @@
-"""Lesson 1: invent a table of hotel guests that is realistic enough to use and safe to share.
+"""Step 1.1: invent a table of hotel guests that is realistic enough to use and safe to share.
 
 Run it with `python main.py`. Every row is invented: Faker makes the names, and this file's own generators make the
 contact details and the stays, so that no address or number can belong to a real person.

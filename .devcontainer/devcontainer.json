@@ -13,7 +13,7 @@
   // The workshop UI opens in the browser. The sandbox (4318) is loaded by the UI in frames, so it must be forwarded;
   // keep it private, the default: the engine accepts only these exact forwarded origins.
   // The API (4317) stays behind the UI's proxy and accepts only loopback Host headers, so it is never forwarded.
-  // The lessons' tests need no model download and no network after setup. Ollama is not in the container: lesson 2's
+  // The lessons' tests need no model download and no network after setup. Ollama is not in the container: step 1.2's
   // live run is optional and meant for your own computer.
   "forwardPorts": [5173, 4318],
   "portsAttributes": {

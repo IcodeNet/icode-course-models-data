@@ -1,4 +1,4 @@
-"""Tests for lesson 3. They compare small hand-made samples and invented tables with the invented reference only."""
+"""Tests for step 1.3. They compare small hand-made samples and invented tables with the invented reference only."""
 
 import numpy as np
 import pytest

@@ -1,4 +1,4 @@
-"""Lesson 3: is an invented table realistic? Compare its shape with the reference, column by column and pair by pair.
+"""Step 1.3: is an invented table realistic? Compare its shape with the reference, column by column and pair by pair.
 
 Run it with `python main.py`. The reference (course_support/reference.py) stands in for the real table, and it is
 invented too. The two generators here learn nothing from its rows: the naive one guesses, and the shaped one uses

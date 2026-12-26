@@ -1,4 +1,4 @@
-"""Lesson 2: invent guest reviews with a small local model, and check every reply before it is kept.
+"""Step 1.2: invent guest reviews with a small local model, and check every reply before it is kept.
 
 Run it with `python main.py` to use the course's stand-in model: hand-written replies, the same every time, with no
 model needed. Run `python main.py --live` to ask a real model through Ollama, on your own computer, after

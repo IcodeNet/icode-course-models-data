@@ -30,6 +30,13 @@
           "steps": [
             "00"
           ]
+        },
+        {
+          "id": "module-recap",
+          "title": "Recap: what we learned",
+          "steps": [
+            "04"
+          ]
         }
       ]
     },
@@ -41,28 +48,28 @@
           "id": "invented-tables",
           "title": "Invented tabular data",
           "steps": [
-            "01"
+            "10"
           ]
         },
         {
           "id": "invented-text",
           "title": "Invented text with a local model",
           "steps": [
-            "02"
+            "11"
           ]
         },
         {
           "id": "is-it-realistic",
           "title": "Is it realistic? Compare to the shape of real data",
           "steps": [
-            "03"
+            "12"
           ]
         },
         {
           "id": "module-recap",
           "title": "Recap: what we learned",
           "steps": [
-            "09"
+            "13"
           ]
         }
       ]
